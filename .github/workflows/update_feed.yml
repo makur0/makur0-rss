@@ -40,6 +40,8 @@ jobs:
           python generate_terazteatr.py || true
           python generate_imdb.py || true
           python generate_goodreads.py || true
+          python generate_lifehacker.py || true
+
 
       - name: Commit and push changes
         run: |
